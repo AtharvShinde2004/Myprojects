@@ -1,6 +1,0 @@
-node_modules/
-public/app.js
-.vercel/
-__pycache__/
-.venv/
-.env*
